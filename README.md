@@ -11,7 +11,7 @@ El responsable de Tenerife Paradise Trail es:
 
 **Eduardo Barranco Pastor**  
 Aplicación: Tenerife Paradise Trail  
-Correo electrónico de contacto: [AÑADIR CORREO ELECTRÓNICO]
+Correo electrónico de contacto: ebarranco1981@gmail.com
 
 ### 2. Finalidad de la aplicación
 
