@@ -81,4 +81,4 @@ Para cualquier consulta relacionada con esta política de privacidad:
 
 **Eduardo Barranco Pastor**  
 Tenerife Paradise Trail  
-Correo electrónico: [AÑADIR CORREO ELECTRÓNICO]
+Correo electrónico: ebarranco1981@gmail.com
